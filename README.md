@@ -1,5 +1,10 @@
 # Status Flow Samples
 
+| Sample | Status |
+|--------|--------|
+| [cap-status-flow](cap-status-flow) | ✅ Available |
+| [rap-status-flow](rap-status-flow) | 🚧 Coming next |
+
 ## cap-status-flow
 
 A CAP service with a Fiori Elements app that shows status transitions using `@flow.status`, plus live UI updates through WebSocket side effects.
@@ -38,3 +43,7 @@ npm run watch-project1
 ```
 
 Opens the Fiori app at http://localhost:4004/project1/index.html (mock user: `alice`).
+
+## rap-status-flow
+
+🚧 Coming next: the same status flow implemented with the ABAP RESTful Application Programming Model (RAP).

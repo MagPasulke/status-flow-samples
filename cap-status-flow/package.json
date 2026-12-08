@@ -1,0 +1,44 @@
+{
+  "name": "cap-status-flow",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@cap-js-community/websocket": "^1.11.4",
+    "@sap/cds": "^10"
+  },
+  "devDependencies": {
+    "@cap-js/cds-typer": ">=0.1",
+    "@cap-js/cds-types": "^0.18.0",
+    "@cap-js/sqlite": "^3",
+    "@types/node": "^24.0.0",
+    "cds-plugin-ui5": "^0.17.0",
+    "tsx": "^4",
+    "typescript": "^7.0.0"
+  },
+  "scripts": {
+    "start": "cds-serve",
+    "watch-project1": "cds watch --open project1/index.html?sap-ui-xx-viewCache=false --livereload false"
+  },
+  "private": true,
+  "imports": {
+    "#cds-models/*": "./@cds-models/*/index.js"
+  },
+  "cds": {
+    "requires": {
+      "[development]": {
+        "auth": {
+          "kind": "mocked",
+          "users": {
+            "alice": {}
+          }
+        }
+      }
+    }
+  },
+  "workspaces": [
+    "app/*"
+  ],
+  "sapux": [
+    "app/project1"
+  ]
+}

@@ -35,7 +35,6 @@ export default class StatusFlowService extends cds.ApplicationService {
 }
 
 async function performCheck(ID: string): Promise<void> {
-    // Replace this delay with the actual backend check.
     await new Promise(resolve => setTimeout(resolve, 10000));
     log.info('Check completed', { ID });
 }

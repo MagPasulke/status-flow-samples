@@ -2,8 +2,8 @@
 
 | Sample | Status |
 |--------|--------|
-| [cap-status-flow](cap-status-flow) | ✅ Available |
-| [rap-status-flow](rap-status-flow) | 🚧 Coming next |
+| [cap-status-flow](cap-status-flow) | Available |
+| [rap-status-flow](rap-status-flow) | Coming next |
 
 ## cap-status-flow
 
@@ -46,4 +46,4 @@ Opens the Fiori app at http://localhost:4004/project1/index.html (mock user: `al
 
 ## rap-status-flow
 
-🚧 Coming next: the same status flow implemented with the ABAP RESTful Application Programming Model (RAP).
+Coming next: the same status flow implemented with the ABAP RESTful Application Programming Model (RAP).

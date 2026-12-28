@@ -180,11 +180,11 @@ CLASS lsc_ZR_SAMPLE IMPLEMENTATION.
 
       ENDCASE.
 
-      IF events IS NOT INITIAL.
-        RAISE ENTITY EVENT zr_sample~statusChanged FROM events.
-      ENDIF.
-
     ENDLOOP.
+
+    IF events IS NOT INITIAL.
+      RAISE ENTITY EVENT zr_sample~statusChanged FROM events.
+    ENDIF.
   ENDMETHOD.
 
   METHOD cleanup_finalize.

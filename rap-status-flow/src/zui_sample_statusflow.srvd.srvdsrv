@@ -1,0 +1,4 @@
+@EndUserText.label: 'Status Flow Service'
+define service ZUI_SAMPLE_STATUSFLOW {
+  expose ZC_SAMPLE as Sample;
+}

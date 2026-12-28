@@ -1,0 +1,2 @@
+@EndUserText.label: 'Type for Status Field'
+define type ZSampleStatus : abap.char( 2 );

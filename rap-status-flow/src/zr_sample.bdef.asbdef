@@ -1,0 +1,46 @@
+managed implementation in class zbp_r_sample unique;
+strict ( 2 );
+with draft;
+
+define behavior for ZR_Sample alias Sample
+draft table zsample_d
+etag master LocalLastChangedAt
+lock master total etag LastChangedAt
+authorization master ( global )
+with additional save
+{
+  create;
+  update;
+  delete;
+
+  field ( numbering : managed, readonly ) SampleUUID;
+  field ( readonly ) Status, LocalCreatedBy, LocalCreatedAt,
+                     LocalLastChangedBy, LocalLastChangedAt, LastChangedAt;
+
+  // Starting Status New
+  determination setInitialStatus on modify { create; }
+
+  // Status Changes triggered by User, projected
+  action ( features : instance ) check result [1] $self;
+  action ( features : instance ) reset result [1] $self;
+
+  // Status Changes triggered by Background Processes, not projected
+  action ( features : instance ) setChecked;
+  action ( features : instance ) setNeedsCorrection;
+
+  // Side Effect Event
+  event statusChanged for side effects;
+
+  side effects
+  {
+    action check affects field *, permissions ( action check, action reset );
+    action reset affects field *, permissions ( action check, action reset );
+    event statusChanged affects field *, permissions ( action check, action reset );
+  }
+
+  draft action ( features : instance ) Edit;
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Resume;
+  draft determine action Prepare;
+}

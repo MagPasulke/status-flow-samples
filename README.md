@@ -46,7 +46,7 @@ Opens the Fiori app at http://localhost:4004/project1/index.html (mock user: `al
  
 ## rap-status-flow
  
-The same status flow as a managed RAP business object with draft and a Fiori elements app, including live UI updates through event-driven side effects. Requires ABAP Platform 2025 (SAP_BASIS 816) or later.
+The same status flow as a managed RAP business object with draft and a Fiori elements app, including live UI updates through event-driven side effects. 
  
 ### How it works
  

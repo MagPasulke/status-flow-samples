@@ -1,6 +1,6 @@
 # rap-status-flow
  
-The [CAP status flow](../cap-status-flow) as a managed RAP business object with draft and a Fiori elements app, including live UI updates through event-driven side effects. Requires ABAP Platform 2025 (SAP_BASIS 816) or later.
+The [CAP status flow](../cap-status-flow) as a managed RAP business object with draft and a Fiori elements app, including live UI updates through event-driven side effects. Done on ABAP Platform 2025 (SAP_BASIS 816), not tested elsewhere.
  
 ## How it works
  
